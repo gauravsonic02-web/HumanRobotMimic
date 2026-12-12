@@ -203,6 +203,8 @@ Clone the repository:
 git clone https://github.com/gauravsonic02-web/HumanRobotMimic.git
 ```
 
+Extract the zip file in the home directory
+
 Enter the project directory:
 
 ```bash
@@ -218,7 +220,7 @@ source /opt/ros/lyrical/setup.bash
 Install the required Python dependencies using an appropriate Python environment:
 
 ```bash
-python3 -m pip install mediapipe opencv-python numpy
+python3 -m pip install mediapipe opencv-python numpy --break-system-packages
 ```
 
 The ROS 2 Python packages should be available from the sourced ROS 2 installation.
