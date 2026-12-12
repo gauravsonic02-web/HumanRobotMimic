@@ -200,7 +200,7 @@ Download the MediaPipe Pose Landmarker Lite model and place it in the project di
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/HumanRobotMimic.git
+git clone https://github.com/gauravsonic02-web/HumanRobotMimic.git
 ```
 
 Enter the project directory:
